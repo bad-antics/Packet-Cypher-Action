@@ -1,0 +1,46 @@
+{
+  "name": "packet-cypher-action",
+  "version": "1.0.0",
+  "description": "Secure packet encryption/decryption and routing action for P2P applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "antX (bad-antics)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bad-antics/Packet-Cypher-Action"
+  },
+  "keywords": [
+    "encryption",
+    "packet",
+    "cypher",
+    "p2p",
+    "security",
+    "cryptography"
+  ],
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "crypto": "builtin",
+    "events": "builtin",
+    "stream": "builtin"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
